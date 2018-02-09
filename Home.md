@@ -26,4 +26,14 @@ Professor: Yug Yung Lee
 
 **Sceenshots:**
 
-1.
+**1. Login page with a username and password**
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP4/blob/master/Documentation/mainpage.PNG)
+
+2. Error message on entering invalid credentials:
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP4/blob/master/Documentation/invalidcredentials.PNG)
+
+3. Translate page to translate a text from one language to other language:
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP4/blob/master/Documentation/engtotelugu.PNG)
