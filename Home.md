@@ -10,7 +10,7 @@ Mail-id: vkpcw@mail.umkc.edu
 
 Professor: Yug Yung Lee
 
-Source code snippets:
+**Source code snippets:**
 
 **1. Code for Username and Password controls:**
 
@@ -23,3 +23,7 @@ Source code snippets:
 **3. Translate API:**
 
 `String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?" + "key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." + "c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" + "lang=" + sourceLang +"-"+outputLang+"&[format=plain]&[options=1]&[callback=set]";`
+
+**Sceenshots:**
+
+1.
